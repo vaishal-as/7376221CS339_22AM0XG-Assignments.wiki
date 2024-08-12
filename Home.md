@@ -126,4 +126,10 @@ docker run -itd -p 7000:80 nginx
 # Writing a Simple FastAPI code in Python
 
 ![Screenshot 2024-08-12 153846](https://github.com/user-attachments/assets/4d67b76f-2113-4b1c-ba52-11b50efd91da)
+
+![Screenshot 2024-08-12 154214](https://github.com/user-attachments/assets/4136a301-e922-4473-876b-c192a8bd1db8)
+
+![Screenshot 2024-08-12 154314](https://github.com/user-attachments/assets/1665f159-f896-4d27-a8cb-ab2b27372258)
+
+![Screenshot 2024-08-12 154334](https://github.com/user-attachments/assets/e5117efe-7f79-4e5b-af69-03acd6a49c58)
 ---
