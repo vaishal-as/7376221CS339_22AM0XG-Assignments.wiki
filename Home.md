@@ -133,3 +133,21 @@ docker run -itd -p 7000:80 nginx
 
 ![Screenshot 2024-08-12 154334](https://github.com/user-attachments/assets/e5117efe-7f79-4e5b-af69-03acd6a49c58)
 ---
+# Writing the docker file for the Python Program
+
+![Screenshot 2024-08-12 204537](https://github.com/user-attachments/assets/762bccbd-1b91-4701-9b5a-e6304f80aedb)
+---
+### Building the Docker File
+
+![Screenshot 2024-08-12 204658](https://github.com/user-attachments/assets/c2c71cb2-a5ab-41e1-a429-93a61e90cccc)
+---
+### Running the Docker image
+
+![Screenshot 2024-08-12 204743](https://github.com/user-attachments/assets/654bf32a-ef87-405e-874a-b16a938f8adf)
+
+- Open the Browser and Type 'localhost:<port number>' type the port number you specified during docker run command
+
+![Screenshot 2024-08-12 204938](https://github.com/user-attachments/assets/b991848c-e805-4e27-85b7-e5446a355429)
+
+![Screenshot 2024-08-12 205016](https://github.com/user-attachments/assets/ae880fa1-248d-43e7-924f-aed014242066)
+---
