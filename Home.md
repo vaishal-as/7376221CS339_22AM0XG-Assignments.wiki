@@ -1,0 +1,89 @@
+# Install Docker Desktop
+
+![Screenshot 2024-08-12 140742](https://github.com/user-attachments/assets/90f6e8ae-7f03-4984-870e-93321f90c59b)
+
+# Introduction To Basic Commands In Docker
+
+- To See about the Docker CLI commands
+
+`docker info`
+
+![Screenshot 2024-08-12 141414](https://github.com/user-attachments/assets/ef22473c-802f-4880-ad0b-545778e56847)
+---
+- To See Docker Installed version
+
+`docker version`
+
+![Screenshot 2024-08-12 141505](https://github.com/user-attachments/assets/68ad919e-f454-4683-b5c2-a0fb5b3e4568)
+---
+`docker --help`
+
+![Screenshot 2024-08-12 141550](https://github.com/user-attachments/assets/cf89488e-25d3-42f7-82f2-44a537a4fd08)
+---
+- To Login to Docker Desktop
+
+`docker login`
+
+![Screenshot 2024-08-12 142239](https://github.com/user-attachments/assets/0cd7d102-52c2-4bc0-8c73-2e8cfa37a045)
+---
+- To search a docker image
+
+`docker search <image name>`
+
+![Screenshot 2024-08-12 143613](https://github.com/user-attachments/assets/12ccd8c2-7122-412b-a96b-52f38f98a56b)
+---
+- To Pull a image
+
+`docker pull <image-name>`
+
+![Screenshot 2024-08-12 144501](https://github.com/user-attachments/assets/b46e048d-d032-4263-bcac-ae6e20f1d02c)
+---
+- To view the Pulled Images
+
+`docker images`
+
+![Screenshot 2024-08-12 144527](https://github.com/user-attachments/assets/30a4ca3a-880d-433a-8d30-c4e3e2f52e6b)
+---
+- To run the pulled images
+
+`docker run -itd <image-name>`
+
+![Screenshot 2024-08-12 144632](https://github.com/user-attachments/assets/41becd51-fd9c-4ec7-91fa-1c6b2f4b7c1d)
+---
+- To List the containers running in our machine
+
+`docker ps`
+
+![Screenshot 2024-08-12 144832](https://github.com/user-attachments/assets/7438d918-563a-4d0f-89c0-d549d103b8e4)
+---
+- To Stop running a container
+
+`docker stop <Container-ID>`
+
+![Screenshot 2024-08-12 144931](https://github.com/user-attachments/assets/d2fdc310-4a58-4585-ab9f-3b5343d2a965)
+---
+- To restart the container 
+
+`docker restart <Container-ID>`
+
+![Screenshot 2024-08-12 145031](https://github.com/user-attachments/assets/ace4ec49-507b-4c52-9fb0-90694aaaccd8)
+---
+- To see the logs of a container
+
+`docker logs <Container-ID>`
+
+![Screenshot 2024-08-12 145208](https://github.com/user-attachments/assets/2fb35850-7e69-4733-872e-824a48dadd04)
+---
+- To start a container
+
+`docker start <Container-ID>`
+
+![Screenshot 2024-08-12 145456](https://github.com/user-attachments/assets/f9955419-b49f-49c4-99fa-78d5388ef431)
+---
+- To run a docker container in our localhost port <Any port number>
+
+`docker run -itd -p 7000:80 nginx`
+
+![Screenshot 2024-08-12 150740](https://github.com/user-attachments/assets/89f1304e-5c99-43b2-9306-378b8fea3009)
+
+![Screenshot 2024-08-12 150905](https://github.com/user-attachments/assets/a5540711-8871-4a0a-8ef9-c7b1fd6da957)
