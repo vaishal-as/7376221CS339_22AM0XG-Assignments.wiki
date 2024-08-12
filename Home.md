@@ -106,6 +106,13 @@ docker start <Container-ID>
 
 ![Screenshot 2024-08-12 145456](https://github.com/user-attachments/assets/f9955419-b49f-49c4-99fa-78d5388ef431)
 ---
+- To Remove Container
+
+```
+docker rm <container-id>
+```
+![Screenshot 2024-08-12 152053](https://github.com/user-attachments/assets/c8ad9a9e-fab2-4b4f-82a5-839f4ba5e906)
+---
 - To Port map a docker container to run in our localhost port <Any port number>
 
 ```
