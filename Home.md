@@ -80,7 +80,7 @@
 
 ![Screenshot 2024-08-12 145456](https://github.com/user-attachments/assets/f9955419-b49f-49c4-99fa-78d5388ef431)
 ---
-- To run a docker container in our localhost port <Any port number>
+- To Port map a docker container to run in our localhost port <Any port number>
 
 `docker run -itd -p 7000:80 nginx`
 
