@@ -333,3 +333,30 @@ docker compose down
 
 ![Screenshot 2024-08-13 150136](https://github.com/user-attachments/assets/52f6c8cf-0e0b-41db-8195-ba39a590a97f)
 ---
+
+# To Create a Classification Algorithm in Python
+
+![Screenshot 2024-08-13 155000](https://github.com/user-attachments/assets/a2f71e64-f459-40d6-bcf3-3563478e078c)
+
+![Screenshot 2024-08-13 155119](https://github.com/user-attachments/assets/6563f084-e4e1-440d-93d8-15241a0cdcc1)
+---
+
+## To Write A docker file
+
+![Screenshot 2024-08-13 155250](https://github.com/user-attachments/assets/0cb0abd9-3911-49a2-9fe2-82c970f775ce)
+---
+
+## To Build the docker file
+
+![Screenshot 2024-08-13 155611](https://github.com/user-attachments/assets/2349ddea-dc64-4030-8a9d-d639f17f7764)
+---
+
+## To run the created images
+
+![Screenshot 2024-08-13 155711](https://github.com/user-attachments/assets/479d5c1f-7a60-4663-a5c4-b6ce44054205)
+---
+
+## To Log the Runed container
+
+![Screenshot 2024-08-13 155822](https://github.com/user-attachments/assets/8f45c34a-c686-43b0-8167-4b8987e23714)
+---
