@@ -195,6 +195,24 @@ docker system prune
 
 ![Screenshot 2024-08-13 095040](https://github.com/user-attachments/assets/9c88064a-1507-4b3a-b6c7-c2a3c6afa88a)
 ---
+
+- To Logout From Docker
+
+```
+docker logout
+```
+
+![Screenshot 2024-08-13 095446](https://github.com/user-attachments/assets/5e1ada49-485b-4b56-9061-dcb53227b3be)
+---
+
+- To Push a image to docker hub
+
+```
+docker push <image name>
+```
+
+![Screenshot 2024-08-13 100154](https://github.com/user-attachments/assets/578c81a7-fe9f-4551-b728-c2621d92167d)
+---
 # Writing a Simple FastAPI code in Python And Creating a Docker image
 
 ### Written A Sample Python Hello World Program using Fastapi 
