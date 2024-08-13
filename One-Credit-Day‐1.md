@@ -243,3 +243,13 @@ docker push <image name>
 
 ![Screenshot 2024-08-12 205016](https://github.com/user-attachments/assets/ae880fa1-248d-43e7-924f-aed014242066)
 ---
+
+## I have Pulled the image of Logesh G (7376222CB128)
+
+![Screenshot 2024-08-13 102223](https://github.com/user-attachments/assets/9b3aecb4-f0f0-44cf-9fed-bb0107d9608d)
+
+![Screenshot 2024-08-13 102309](https://github.com/user-attachments/assets/c2e88792-479e-4266-b7d7-3947d6f760d4)
+
+![Screenshot 2024-08-13 102321](https://github.com/user-attachments/assets/2e13f3fc-b6f4-4b71-8362-27f152673d0e)
+
+---
