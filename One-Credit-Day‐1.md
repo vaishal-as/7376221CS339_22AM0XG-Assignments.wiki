@@ -58,6 +58,15 @@ docker images
 
 ![Screenshot 2024-08-12 144527](https://github.com/user-attachments/assets/30a4ca3a-880d-433a-8d30-c4e3e2f52e6b)
 ---
+
+- To Delete a docker image
+
+```
+docker rmi <image name>
+```
+
+![Screenshot 2024-08-13 092409](https://github.com/user-attachments/assets/d6ac3ffb-f010-48bf-8cbc-e8e818eb422f)
+---
 - To run the pulled images
 
 ```
@@ -122,6 +131,69 @@ docker run -itd -p 7000:80 nginx
 ![Screenshot 2024-08-12 150740](https://github.com/user-attachments/assets/89f1304e-5c99-43b2-9306-378b8fea3009)
 
 ![Screenshot 2024-08-12 150905](https://github.com/user-attachments/assets/a5540711-8871-4a0a-8ef9-c7b1fd6da957)
+---
+
+- To Inspect a docker image
+
+```
+docker inspect <image name>
+```
+
+![Screenshot 2024-08-13 092640](https://github.com/user-attachments/assets/d9ab4600-3da6-48b6-b7b1-e29b083b54fe)
+---
+
+- To save a image as tar file
+
+```
+docker save -o <tar file name> <image name>
+```
+
+![Screenshot 2024-08-13 093223](https://github.com/user-attachments/assets/20c5769f-87b2-4433-b2a7-7db5431414fc)
+---
+
+- To Unzip or To load a Unziped File
+
+```
+docker load -i <Tar file name>
+```
+
+![Screenshot 2024-08-13 093608](https://github.com/user-attachments/assets/a4b05e67-1c8d-4f09-9bc0-ef6bdc4eb096)
+---
+
+- To execute a container
+
+```
+docker exec -it <Container-ID> /bin/bash
+```
+
+![Screenshot 2024-08-13 094212](https://github.com/user-attachments/assets/b3cabd5e-b106-4011-9fc3-9d4c5ecd2973)
+---
+
+- To rename a Docker container
+
+```
+docker rename <old_name> <new_name>
+```
+
+![Screenshot 2024-08-13 094505](https://github.com/user-attachments/assets/3bb10e55-af98-4401-a62f-6df3ca314d0a)
+---
+
+- To View the history of a image
+
+```
+docker history <image name>
+```
+
+![Screenshot 2024-08-13 094641](https://github.com/user-attachments/assets/d07118f5-a6a0-43a6-9318-49d6b25a8e2b)
+---
+
+- To remove unwanted files
+
+```
+docker system prune
+```
+
+![Screenshot 2024-08-13 095040](https://github.com/user-attachments/assets/9c88064a-1507-4b3a-b6c7-c2a3c6afa88a)
 ---
 # Writing a Simple FastAPI code in Python And Creating a Docker image
 
