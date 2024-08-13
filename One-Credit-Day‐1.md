@@ -253,3 +253,83 @@ docker push <image name>
 ![Screenshot 2024-08-13 102321](https://github.com/user-attachments/assets/2e13f3fc-b6f4-4b71-8362-27f152673d0e)
 
 ---
+
+## Docker Compose
+
+- To check the version of docker compose
+
+```
+docker compose version
+```
+
+![Screenshot 2024-08-13 144256](https://github.com/user-attachments/assets/c21fb2db-6426-41ac-9968-f0187a3a9c78)
+
+---
+
+- Docker Compose File
+
+![Screenshot 2024-08-13 144352](https://github.com/user-attachments/assets/3066e6b7-93ae-4392-800e-f2fa1520f99e)
+---
+
+- To create the container using Compose
+
+```
+docker compose up
+```
+
+![Screenshot 2024-08-13 144438](https://github.com/user-attachments/assets/c801accb-07c4-4457-8a5f-a42dd6313b78)
+
+![Screenshot 2024-08-13 144548](https://github.com/user-attachments/assets/8de6cef5-4db1-49d9-86e9-9336f0f3a149)
+---
+
+- To create the container using compose using -d
+
+`-d -> to run in background`
+
+![Screenshot 2024-08-13 144748](https://github.com/user-attachments/assets/1d269ebb-7998-424d-96f1-1f9aaada79c4)
+---
+
+- To see the container using ps
+
+```
+docker compose ps
+```
+
+![Screenshot 2024-08-13 145052](https://github.com/user-attachments/assets/a6c7cc36-4875-408b-ab0a-30b57b60cff1)
+---
+
+- To stop the running container 
+
+```
+docker compose stop
+```
+
+![Screenshot 2024-08-13 145231](https://github.com/user-attachments/assets/b9fac06d-a56c-412a-8689-681f7cd5250a)
+---
+
+- To restart the stopped container 
+
+```
+docker compose restart
+```
+
+![Screenshot 2024-08-13 145356](https://github.com/user-attachments/assets/8b993446-5544-43c7-8714-e1de6b585a8d)
+---
+
+- To see the log of the containers created using the compose
+
+```
+docker compose logs
+```
+
+![Screenshot 2024-08-13 145613](https://github.com/user-attachments/assets/42be579d-a9b0-4262-9c2f-af2d74f14bd2)
+---
+
+- To stop and remove the created using compose
+
+```
+docker compose down
+```
+
+![Screenshot 2024-08-13 150136](https://github.com/user-attachments/assets/52f6c8cf-0e0b-41db-8195-ba39a590a97f)
+---
